@@ -1,0 +1,116 @@
+/* Estilos Globales */
+body {
+    font-family: 'Verdana', sans-serif; /* Fuente */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* Color de fondo muy claro */
+    color: #333;
+}
+
+/* Encabezado */
+header {
+    background-color: #4CAF50; /* Verde principal */
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em; /* Tamaño de fuente grande */
+    margin-bottom: 5px;
+}
+
+/* Contenedor del Catálogo (DIV principal) */
+.catalogo {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center; /* Centrar los divs internos */
+}
+
+.catalogo h2 {
+    color: #4CAF50;
+    margin-bottom: 30px;
+}
+
+/* Estilo para cada Producto (DIV) */
+.producto {
+    display: inline-block; /* Permite que se pongan uno al lado del otro */
+    width: 30%; /* Deja espacio para el margen y el padding */
+    margin: 0 1.5% 30px 1.5%;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    vertical-align: top;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.producto h3 {
+    color: #333;
+    font-size: 1.3em;
+}
+
+/* Imagen (IMG) */
+.producto img {
+    width: 100%; /* Ocupa el ancho del contenedor producto */
+    height: auto;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+/* Lista (UL y LI) */
+.producto ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+}
+
+.producto li {
+    background-color: #f1f1f1;
+    margin-bottom: 5px;
+    padding: 5px;
+    border-left: 3px solid #4CAF50;
+}
+
+/* Formulario (FORM) */
+.form-compra {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #ccc;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.form-compra input[type="text"] {
+    padding: 5px; /* Tamaño */
+    border: 1px solid #ccc; /* Color de borde */
+    width: 50px;
+}
+
+/* Botón */
+.form-compra button {
+    background-color: #008CBA; /* Color azul de acción */
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333; /* Color oscuro */
+    color: white;
+    font-size: 0.9em;
+}
